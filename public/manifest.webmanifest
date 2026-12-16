@@ -2,9 +2,9 @@
   "name": "Accomplices — Mysteries for Two",
   "short_name": "Accomplices",
   "description": "Cinematic mystery cases for two detectives on one screen.",
-  "start_url": "/",
+  "start_url": "./",
   "display": "fullscreen",
   "background_color": "#06080c",
   "theme_color": "#07090d",
-  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+  "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
 }

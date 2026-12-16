@@ -2,6 +2,8 @@
 
 A cinematic mystery game for couples, played side by side on one screen. Two detectives search rooms by lamplight, question people, pin evidence to a board, and then have to agree on what the truth is for.
 
+**Play it in the browser:** https://andreidavid03.github.io/accomplices/
+
 ![The case cabinet](docs/screenshots/01-cabinet.jpg)
 
 ## Run it
@@ -18,6 +20,8 @@ Then open http://localhost:5183. Progress saves automatically in the browser.
 | `npm run dev` | Start the game locally |
 | `npm test` | Check every case is valid and can be finished |
 | `npm run build` | Type-check and build for production into `dist/` |
+
+Every push to `main` runs the tests, builds the game and publishes it to GitHub Pages (`.github/workflows/pages.yml`).
 
 ## The three cases
 
